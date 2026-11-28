@@ -6378,6 +6378,128 @@
     "invalidation": "A close above $64.96, 7% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-11-28": [
+   {
+    "date": "2026-11-28",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "lean": "down",
+    "score": -0.44,
+    "conviction": "Medium",
+    "price": 172.17,
+    "etf_price": 160.15,
+    "reasons": [
+     "67.7\u00d7 forward earnings, pricier than the group median of 18.3\u00d7",
+     "Lagging its sector group: +20% over the past year (excluding the last month) vs. a median of +36%",
+     "Less analyst upside than its group: the average target is +29% from here vs. a median of +55%"
+    ],
+    "risk": "Trading 11% above its 200-day average ($154.48), which cuts against the call.",
+    "invalidation": "A close above $217.77, 26% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-11-28",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "lean": "up",
+    "score": 0.395,
+    "conviction": "Low",
+    "price": 172.17,
+    "etf_price": 55.48,
+    "reasons": [
+     "Faster growth than its group: revenue +96% year over year vs. a median of +26%",
+     "Trading 11% above its 200-day average ($154.48)",
+     "Leading its sector group: +20% over the past year (excluding the last month) vs. a median of +12%"
+    ],
+    "risk": "67.7\u00d7 forward earnings, pricier than the group median of 20.4\u00d7, which cuts against the call.",
+    "invalidation": "A close below $154.48, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-11-28",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "lean": "up",
+    "score": 0.557,
+    "conviction": "Medium",
+    "price": 812.87,
+    "etf_price": 57.16,
+    "reasons": [
+     "Faster growth than its group: revenue +23% year over year vs. a median of +11%",
+     "Leading its sector group: +18% over the past year (excluding the last month) vs. a median of +13%",
+     "More analyst upside than its group: the average target is +27% from here vs. a median of +17%"
+    ],
+    "risk": "Trading 14% below its 200-day average ($946.48), which cuts against the call.",
+    "invalidation": "A close below $693.89, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-11-28",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "SBUX",
+    "name": "Starbucks Corporation",
+    "lean": "up",
+    "score": 0.179,
+    "conviction": "Low",
+    "price": 108.8,
+    "etf_price": 119.97,
+    "reasons": [
+     "Leading its sector group: +22% over the past year (excluding the last month) vs. a median of -5%",
+     "Trading 9% above its 200-day average ($99.84)",
+     "29.2\u00d7 forward earnings, pricier than the group median of 24.2\u00d7"
+    ],
+    "risk": "Slower growth than its group: revenue -4% year over year vs. a median of +5%, which cuts against the call.",
+    "invalidation": "A close below $99.84, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-11-28",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "MPC",
+    "name": "Marathon Petroleum Corporation",
+    "lean": "up",
+    "score": 1.346,
+    "conviction": "High",
+    "price": 359.8,
+    "etf_price": 61.67,
+    "reasons": [
+     "Leading its sector group: +135% over the past year (excluding the last month) vs. a median of +69%",
+     "Trading 17% above its 200-day average ($308.08)",
+     "Faster growth than its group: revenue +61% year over year vs. a median of +35%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $308.08, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-11-28",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "VMRK",
+    "name": "Vivmark Residential",
+    "lean": "down",
+    "score": -0.26,
+    "conviction": "Low",
+    "price": 65.56,
+    "etf_price": 44.14,
+    "reasons": [
+     "162.9\u00d7 forward earnings, pricier than the group median of 42.9\u00d7",
+     "Lagging its sector group: +4% over the past year (excluding the last month) vs. a median of +9%",
+     "Less analyst upside than its group: the average target is +10% from here vs. a median of +11%"
+    ],
+    "risk": "Faster growth than its group: revenue +55% year over year vs. a median of +12%, which cuts against the call.",
+    "invalidation": "A close above $71.43, 9% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
   ]
  }
 }
