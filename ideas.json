@@ -6500,6 +6500,127 @@
     "invalidation": "A close above $71.43, 9% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-11-29": [
+   {
+    "date": "2026-11-29",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "lean": "up",
+    "score": 0.309,
+    "conviction": "Low",
+    "price": 424.54,
+    "etf_price": 160.15,
+    "reasons": [
+     "Leading its sector group: +181% over the past year (excluding the last month) vs. a median of +36%",
+     "Trading 2% below its 200-day average ($434.01)"
+    ],
+    "risk": "Slower growth than its group: revenue +45% year over year vs. a median of +49%, which cuts against the call.",
+    "invalidation": "A close below $286.08, 33% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-11-29",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "lean": "down",
+    "score": -0.068,
+    "conviction": "Low",
+    "price": 254.12,
+    "etf_price": 55.48,
+    "reasons": [
+     "Slower growth than its group: revenue +12% year over year vs. a median of +26%",
+     "Less analyst upside than its group: the average target is +28% from here vs. a median of +29%",
+     "Lagging its sector group: +11% over the past year (excluding the last month) vs. a median of +12%"
+    ],
+    "risk": "Trading 3% above its 200-day average ($246.03), which cuts against the call.",
+    "invalidation": "A close above $292.26, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-11-29",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "MS",
+    "name": "Morgan Stanley",
+    "lean": "up",
+    "score": 0.198,
+    "conviction": "Low",
+    "price": 170.88,
+    "etf_price": 57.16,
+    "reasons": [
+     "Leading its sector group: +17% over the past year (excluding the last month) vs. a median of +13%",
+     "More analyst upside than its group: the average target is +24% from here vs. a median of +17%",
+     "12.5\u00d7 forward earnings, cheaper than the group median of 12.6\u00d7"
+    ],
+    "risk": "Trading 11% below its 200-day average ($192.34), which cuts against the call.",
+    "invalidation": "A close below $148.56, 13% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-11-29",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "BKNG",
+    "name": "Booking Holdings Inc.",
+    "lean": "down",
+    "score": -0.615,
+    "conviction": "Medium",
+    "price": 150.39,
+    "etf_price": 119.97,
+    "reasons": [
+     "Lagging its sector group: -24% over the past year (excluding the last month) vs. a median of -5%",
+     "Trading 13% below its 200-day average ($172.67)",
+     "Slower growth than its group: revenue -1% year over year vs. a median of +5%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +43% from here vs. a median of +5%, which cuts against the call.",
+    "invalidation": "A close above $172.67, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-11-29",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "lean": "up",
+    "score": 0.773,
+    "conviction": "Medium",
+    "price": 242.12,
+    "etf_price": 61.67,
+    "reasons": [
+     "Leading its sector group: +108% over the past year (excluding the last month) vs. a median of +69%",
+     "Trading 17% above its 200-day average ($206.87)",
+     "7.8\u00d7 forward earnings, cheaper than the group median of 12.5\u00d7"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $207.01, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-11-29",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "PSA",
+    "name": "Public Storage",
+    "lean": "up",
+    "score": 0.259,
+    "conviction": "Low",
+    "price": 338.2,
+    "etf_price": 44.14,
+    "reasons": [
+     "Trading 11% above its 200-day average ($303.86)",
+     "Leading its sector group: +19% over the past year (excluding the last month) vs. a median of +9%",
+     "38.2\u00d7 forward earnings, cheaper than the group median of 42.9\u00d7"
+    ],
+    "risk": "Less analyst upside than its group: the average target is +2% from here vs. a median of +11%, which cuts against the call.",
+    "invalidation": "A close below $304.17, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
   ]
  }
 }
