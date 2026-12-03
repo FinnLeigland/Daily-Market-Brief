@@ -6863,6 +6863,125 @@
     "invalidation": "A close above $95.70, 10% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-12-03": [
+   {
+    "date": "2026-12-03",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "lean": "down",
+    "score": -0.184,
+    "conviction": "Low",
+    "price": 476.54,
+    "etf_price": 164.07,
+    "reasons": [
+     "Lagging its sector group: +5% over the past year (excluding the last month) vs. a median of +28%",
+     "Slower growth than its group: revenue +19% year over year vs. a median of +49%",
+     "Less analyst upside than its group: the average target is +33% from here vs. a median of +44%"
+    ],
+    "risk": "Trading 7% above its 200-day average ($444.93), which cuts against the call.",
+    "invalidation": "A close above $546.75, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-03",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "lean": "up",
+    "score": 0.057,
+    "conviction": "Low",
+    "price": 476.54,
+    "etf_price": 57.28,
+    "reasons": [
+     "Trading 7% above its 200-day average ($444.93)",
+     "19.7\u00d7 forward earnings, pricier than the group median of 19.7\u00d7"
+    ],
+    "risk": "Slower growth than its group: revenue +19% year over year vs. a median of +26%, which cuts against the call.",
+    "invalidation": "A close below $444.93, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-03",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "BAC",
+    "name": "Bank of America Corporation",
+    "lean": "down",
+    "score": -0.509,
+    "conviction": "Medium",
+    "price": 48.5,
+    "etf_price": 57.21,
+    "reasons": [
+     "Lagging its sector group: -5% over the past year (excluding the last month) vs. a median of +13%",
+     "Trading 11% below its 200-day average ($54.21)",
+     "Slower growth than its group: revenue +3% year over year vs. a median of +11%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +28% from here vs. a median of +17%, which cuts against the call.",
+    "invalidation": "A close above $53.22, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-03",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "LOW",
+    "name": "Lowe's Companies, Inc.",
+    "lean": "down",
+    "score": -0.048,
+    "conviction": "Low",
+    "price": 236.47,
+    "etf_price": 121.36,
+    "reasons": [
+     "Lagging its sector group: -10% over the past year (excluding the last month) vs. a median of -4%",
+     "More analyst upside than its group: the average target is +6% from here vs. a median of +6%"
+    ],
+    "risk": "Faster growth than its group: revenue +9% year over year vs. a median of +5%, which cuts against the call.",
+    "invalidation": "A close above $266.53, 13% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-03",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "CVX",
+    "name": "Chevron Corporation",
+    "lean": "down",
+    "score": -0.222,
+    "conviction": "Low",
+    "price": 215.67,
+    "etf_price": 63.64,
+    "reasons": [
+     "Lagging its sector group: +53% over the past year (excluding the last month) vs. a median of +62%",
+     "Less analyst upside than its group: the average target is +12% from here vs. a median of +13%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $238.86, 11% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-03",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "PLD",
+    "name": "Prologis, Inc.",
+    "lean": "down",
+    "score": -0.559,
+    "conviction": "Medium",
+    "price": 127.99,
+    "etf_price": 43.79,
+    "reasons": [
+     "Lagging its sector group: +4% over the past year (excluding the last month) vs. a median of +13%",
+     "Trading 6% below its 200-day average ($135.93)",
+     "Slower growth than its group: revenue +10% year over year vs. a median of +12%"
+    ],
+    "risk": "35.5\u00d7 forward earnings, cheaper than the group median of 43.5\u00d7, which cuts against the call.",
+    "invalidation": "A close above $135.93, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
