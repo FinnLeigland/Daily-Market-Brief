@@ -6982,6 +6982,126 @@
     "invalidation": "A close above $135.93, the 200-day moving average.",
     "ai": null
    }
+  ],
+  "2026-12-04": [
+   {
+    "date": "2026-12-04",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "lean": "down",
+    "score": -0.411,
+    "conviction": "Medium",
+    "price": 60.1,
+    "etf_price": 161.9,
+    "reasons": [
+     "Trading 32% below its 200-day average ($88.08)",
+     "Leading its sector group: +33% over the past year (excluding the last month) vs. a median of +28%",
+     "Slower growth than its group: revenue +21% year over year vs. a median of +42%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +48% from here vs. a median of +41%, which cuts against the call.",
+    "invalidation": "A close above $82.63, 37% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-04",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "lean": "down",
+    "score": -0.612,
+    "conviction": "Medium",
+    "price": 98.26,
+    "etf_price": 56.51,
+    "reasons": [
+     "Lagging its sector group: -40% over the past year (excluding the last month) vs. a median of -2%",
+     "Trading 35% below its 200-day average ($150.10)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +140% from here vs. a median of +31%, which cuts against the call.",
+    "invalidation": "A close above $124.66, 27% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-04",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "WFC",
+    "name": "Wells Fargo & Company",
+    "lean": "down",
+    "score": -0.654,
+    "conviction": "Medium",
+    "price": 80.79,
+    "etf_price": 56.47,
+    "reasons": [
+     "Lagging its sector group: -1% over the past year (excluding the last month) vs. a median of +15%",
+     "Slower growth than its group: revenue +0% year over year vs. a median of +11%",
+     "Trading 1% below its 200-day average ($81.99)"
+    ],
+    "risk": "10.1\u00d7 forward earnings, cheaper than the group median of 12.5\u00d7, which cuts against the call.",
+    "invalidation": "A close above $81.99, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-04",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "HD",
+    "name": "The Home Depot, Inc.",
+    "lean": "up",
+    "score": 0.01,
+    "conviction": "Low",
+    "price": 357.57,
+    "etf_price": 120.1,
+    "reasons": [
+     "Trading 10% above its 200-day average ($325.49)",
+     "22.8\u00d7 forward earnings, cheaper than the group median of 23.9\u00d7"
+    ],
+    "risk": "Leading its sector group: +2% over the past year (excluding the last month) vs. a median of -0%, which cuts against the call.",
+    "invalidation": "A close below $325.49, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-04",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "KMI",
+    "name": "Kinder Morgan, Inc.",
+    "lean": "down",
+    "score": -0.928,
+    "conviction": "High",
+    "price": 32.93,
+    "etf_price": 62.76,
+    "reasons": [
+     "Lagging its sector group: +20% over the past year (excluding the last month) vs. a median of +47%",
+     "Slower growth than its group: revenue +9% year over year vs. a median of +34%",
+     "21.4\u00d7 forward earnings, pricier than the group median of 12.4\u00d7"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $36.12, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-04",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "CBRE",
+    "name": "CBRE Group, Inc.",
+    "lean": "down",
+    "score": -0.488,
+    "conviction": "Medium",
+    "price": 135.86,
+    "etf_price": 44.24,
+    "reasons": [
+     "Lagging its sector group: -13% over the past year (excluding the last month) vs. a median of +15%",
+     "Trading 2% below its 200-day average ($138.29)",
+     "Faster growth than its group: revenue +13% year over year vs. a median of +12%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +25% from here vs. a median of +9%, which cuts against the call.",
+    "invalidation": "A close above $138.29, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
