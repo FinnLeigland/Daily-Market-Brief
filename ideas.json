@@ -7222,6 +7222,124 @@
     "invalidation": "A close below $228.12, 10% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-12-06": [
+   {
+    "date": "2026-12-06",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "lean": "down",
+    "score": -0.155,
+    "conviction": "Low",
+    "price": 109.46,
+    "etf_price": 160.81,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +18% from here vs. a median of +42%",
+     "Leading its sector group: +36% over the past year (excluding the last month) vs. a median of +28%",
+     "Slower growth than its group: revenue +24% year over year vs. a median of +42%"
+    ],
+    "risk": "18.1\u00d7 forward earnings, cheaper than the group median of 22.1\u00d7, which cuts against the call.",
+    "invalidation": "A close above $127.87, 17% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-06",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "lean": "up",
+    "score": 0.074,
+    "conviction": "Low",
+    "price": 625.7,
+    "etf_price": 56.31,
+    "reasons": [
+     "17.6\u00d7 forward earnings, cheaper than the group median of 21.0\u00d7"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $509.95, 18% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-06",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "BRK-B",
+    "name": "Berkshire Hathaway Inc.",
+    "lean": "down",
+    "score": -0.267,
+    "conviction": "Low",
+    "price": 581.95,
+    "etf_price": 56.45,
+    "reasons": [
+     "Less analyst upside than its group: the average target is -3% from here vs. a median of +20%",
+     "25.5\u00d7 forward earnings, pricier than the group median of 12.4\u00d7"
+    ],
+    "risk": "Trading 15% above its 200-day average ($506.00), which cuts against the call.",
+    "invalidation": "A close above $620.14, 7% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-06",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "TJX",
+    "name": "The TJX Companies, Inc.",
+    "lean": "down",
+    "score": -0.283,
+    "conviction": "Low",
+    "price": 138.83,
+    "etf_price": 119.95,
+    "reasons": [
+     "Trading 6% below its 200-day average ($148.45)",
+     "Lagging its sector group: -3% over the past year (excluding the last month) vs. a median of -0%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +19% from here vs. a median of +5%, which cuts against the call.",
+    "invalidation": "A close above $148.45, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-06",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "WMB",
+    "name": "The Williams Companies, Inc.",
+    "lean": "down",
+    "score": -1.03,
+    "conviction": "High",
+    "price": 73.1,
+    "etf_price": 62.91,
+    "reasons": [
+     "Lagging its sector group: +14% over the past year (excluding the last month) vs. a median of +47%",
+     "28.7\u00d7 forward earnings, pricier than the group median of 12.4\u00d7",
+     "Trading 2% above its 200-day average ($71.93)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +18% from here vs. a median of +14%, which cuts against the call.",
+    "invalidation": "A close above $81.60, 12% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-06",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "EQIX",
+    "name": "Equinix, Inc.",
+    "lean": "up",
+    "score": 0.608,
+    "conviction": "Medium",
+    "price": 1014.52,
+    "etf_price": 44.36,
+    "reasons": [
+     "Leading its sector group: +46% over the past year (excluding the last month) vs. a median of +15%",
+     "More analyst upside than its group: the average target is +22% from here vs. a median of +9%",
+     "49.0\u00d7 forward earnings, pricier than the group median of 38.5\u00d7"
+    ],
+    "risk": "Trading 1% below its 200-day average ($1,022.45), which cuts against the call.",
+    "invalidation": "A close below $894.79, 12% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
   ]
  }
 }
