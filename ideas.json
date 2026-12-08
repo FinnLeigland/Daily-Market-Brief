@@ -7340,6 +7340,128 @@
     "invalidation": "A close below $894.79, 12% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-12-07": [
+   {
+    "date": "2026-12-07",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "lean": "up",
+    "score": 1.56,
+    "conviction": "High",
+    "price": 678.12,
+    "etf_price": 157.23,
+    "reasons": [
+     "Leading its sector group: +190% over the past year (excluding the last month) vs. a median of +24%",
+     "Faster growth than its group: revenue +379% year over year vs. a median of +42%",
+     "More analyst upside than its group: the average target is +118% from here vs. a median of +45%"
+    ],
+    "risk": "Trading 14% below its 200-day average ($786.57), which cuts against the call.",
+    "invalidation": "A close below $418.63, 38% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-07",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "lean": "down",
+    "score": -0.865,
+    "conviction": "High",
+    "price": 368.12,
+    "etf_price": 55.15,
+    "reasons": [
+     "170.1\u00d7 forward earnings, pricier than the group median of 21.1\u00d7",
+     "Lagging its sector group: -24% over the past year (excluding the last month) vs. a median of -10%",
+     "Slower growth than its group: revenue -0% year over year vs. a median of +22%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $380.94, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-07",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "C",
+    "name": "Citigroup Inc.",
+    "lean": "up",
+    "score": 0.149,
+    "conviction": "Low",
+    "price": 115.24,
+    "etf_price": 56.25,
+    "reasons": [
+     "8.8\u00d7 forward earnings, cheaper than the group median of 12.3\u00d7",
+     "More analyst upside than its group: the average target is +29% from here vs. a median of +21%",
+     "Leading its sector group: +12% over the past year (excluding the last month) vs. a median of +10%"
+    ],
+    "risk": "Trading 8% below its 200-day average ($125.81), which cuts against the call.",
+    "invalidation": "A close below $100.21, 13% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-07",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "lean": "down",
+    "score": -1.101,
+    "conviction": "High",
+    "price": 368.12,
+    "etf_price": 117.33,
+    "reasons": [
+     "Lagging its sector group: -24% over the past year (excluding the last month) vs. a median of -2%",
+     "170.1\u00d7 forward earnings, pricier than the group median of 23.7\u00d7",
+     "Trading 3% below its 200-day average ($380.94)"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $380.94, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-07",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "EOG",
+    "name": "EOG Resources, Inc.",
+    "lean": "down",
+    "score": -0.148,
+    "conviction": "Low",
+    "price": 149.61,
+    "etf_price": 62.49,
+    "reasons": [
+     "Lagging its sector group: +33% over the past year (excluding the last month) vs. a median of +44%",
+     "Less analyst upside than its group: the average target is +12% from here vs. a median of +15%",
+     "Trading 7% above its 200-day average ($140.35)"
+    ],
+    "risk": "8.8\u00d7 forward earnings, cheaper than the group median of 12.4\u00d7, which cuts against the call.",
+    "invalidation": "A close above $169.37, 13% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-07",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "SPG",
+    "name": "Simon Property Group, Inc.",
+    "lean": "up",
+    "score": 0.423,
+    "conviction": "Medium",
+    "price": 230.74,
+    "etf_price": 44.19,
+    "reasons": [
+     "Leading its sector group: +29% over the past year (excluding the last month) vs. a median of +13%",
+     "Trading 11% above its 200-day average ($208.29)",
+     "34.0\u00d7 forward earnings, cheaper than the group median of 38.0\u00d7"
+    ],
+    "risk": "Less analyst upside than its group: the average target is +5% from here vs. a median of +10%, which cuts against the call.",
+    "invalidation": "A close below $211.41, 8% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
   ]
  }
 }
