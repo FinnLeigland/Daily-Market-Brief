@@ -7582,6 +7582,122 @@
     "invalidation": "A close above $59.77, the 200-day moving average.",
     "ai": null
    }
+  ],
+  "2026-12-09": [
+   {
+    "date": "2026-12-09",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "lean": "up",
+    "score": 0.741,
+    "conviction": "Medium",
+    "price": 437.85,
+    "etf_price": 160.87,
+    "reasons": [
+     "Leading its sector group: +130% over the past year (excluding the last month) vs. a median of +27%"
+    ],
+    "risk": "24.9\u00d7 forward earnings, pricier than the group median of 22.4\u00d7, which cuts against the call.",
+    "invalidation": "A close below $292.39, 33% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "lean": "up",
+    "score": 0.27,
+    "conviction": "Low",
+    "price": 257.55,
+    "etf_price": 56.53,
+    "reasons": [
+     "Leading its sector group: +18% over the past year (excluding the last month) vs. a median of -5%"
+    ],
+    "risk": "Slower growth than its group: revenue +12% year over year vs. a median of +22%, which cuts against the call.",
+    "invalidation": "A close below $248.21, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "MS",
+    "name": "Morgan Stanley",
+    "lean": "down",
+    "score": -0.275,
+    "conviction": "Low",
+    "price": 168.44,
+    "etf_price": 56.2,
+    "reasons": [
+     "Lagging its sector group: +8% over the past year (excluding the last month) vs. a median of +12%",
+     "Trading 12% below its 200-day average ($192.44)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +25% from here vs. a median of +21%, which cuts against the call.",
+    "invalidation": "A close above $190.43, 13% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "BKNG",
+    "name": "Booking Holdings Inc.",
+    "lean": "down",
+    "score": -0.278,
+    "conviction": "Low",
+    "price": 155.42,
+    "etf_price": 116.71,
+    "reasons": [
+     "Trading 10% below its 200-day average ($172.20)",
+     "Lagging its sector group: -20% over the past year (excluding the last month) vs. a median of +0%",
+     "Slower growth than its group: revenue -1% year over year vs. a median of +5%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +38% from here vs. a median of +7%, which cuts against the call.",
+    "invalidation": "A close above $172.20, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "lean": "up",
+    "score": 0.983,
+    "conviction": "High",
+    "price": 249.67,
+    "etf_price": 62.82,
+    "reasons": [
+     "Leading its sector group: +86% over the past year (excluding the last month) vs. a median of +45%",
+     "Trading 18% above its 200-day average ($210.76)",
+     "8.2\u00d7 forward earnings, cheaper than the group median of 12.4\u00d7"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $213.49, 14% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "PSA",
+    "name": "Public Storage",
+    "lean": "up",
+    "score": 0.444,
+    "conviction": "Medium",
+    "price": 335.93,
+    "etf_price": 44.2,
+    "reasons": [
+     "Leading its sector group: +31% over the past year (excluding the last month) vs. a median of +14%",
+     "Trading 10% above its 200-day average ($305.58)"
+    ],
+    "risk": "Less analyst upside than its group: the average target is +3% from here vs. a median of +11%, which cuts against the call.",
+    "invalidation": "A close below $305.58, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
