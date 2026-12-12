@@ -7818,6 +7818,123 @@
     "invalidation": "A close above $211.43, 12% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-12-11": [
+   {
+    "date": "2026-12-11",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "lean": "up",
+    "score": 0.211,
+    "conviction": "Low",
+    "price": 439.82,
+    "etf_price": 156.07,
+    "reasons": [
+     "Trading 47% above its 200-day average ($299.60)",
+     "Leading its sector group: +73% over the past year (excluding the last month) vs. a median of +28%"
+    ],
+    "risk": "89.3\u00d7 forward earnings, pricier than the group median of 21.7\u00d7, which cuts against the call.",
+    "invalidation": "A close below $334.40, 24% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "lean": "up",
+    "score": 0.43,
+    "conviction": "Medium",
+    "price": 439.91,
+    "etf_price": 55.43,
+    "reasons": [
+     "Leading its sector group: +10% over the past year (excluding the last month) vs. a median of -6%",
+     "More analyst upside than its group: the average target is +45% from here vs. a median of +27%",
+     "18.2\u00d7 forward earnings, cheaper than the group median of 21.2\u00d7"
+    ],
+    "risk": "Slower growth than its group: revenue +19% year over year vs. a median of +22%, which cuts against the call.",
+    "invalidation": "A close below $373.76, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "lean": "up",
+    "score": 0.034,
+    "conviction": "Low",
+    "price": 792.53,
+    "etf_price": 54.31,
+    "reasons": [
+     "Faster growth than its group: revenue +23% year over year vs. a median of +11%",
+     "10.7\u00d7 forward earnings, cheaper than the group median of 11.8\u00d7"
+    ],
+    "risk": "Lagging its sector group: +6% over the past year (excluding the last month) vs. a median of +13%, which cuts against the call.",
+    "invalidation": "A close below $676.06, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "HLT",
+    "name": "Hilton Worldwide Holdings Inc.",
+    "lean": "up",
+    "score": 0.528,
+    "conviction": "Medium",
+    "price": 365.18,
+    "etf_price": 115.27,
+    "reasons": [
+     "Leading its sector group: +39% over the past year (excluding the last month) vs. a median of -1%",
+     "Trading 11% above its 200-day average ($329.58)"
+    ],
+    "risk": "34.9\u00d7 forward earnings, pricier than the group median of 23.4\u00d7, which cuts against the call.",
+    "invalidation": "A close below $329.58, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "lean": "down",
+    "score": -0.003,
+    "conviction": "Low",
+    "price": 128.37,
+    "etf_price": 58.82,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +20% from here vs. a median of +21%",
+     "Slower growth than its group: revenue +29% year over year vs. a median of +34%"
+    ],
+    "risk": "Trading 3% above its 200-day average ($124.54), which cuts against the call.",
+    "invalidation": "A close above $146.07, 14% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "VMRK",
+    "name": "Vivmark Residential",
+    "lean": "up",
+    "score": 0.306,
+    "conviction": "Low",
+    "price": 66.17,
+    "etf_price": 43.57,
+    "reasons": [
+     "Faster growth than its group: revenue +55% year over year vs. a median of +12%",
+     "Trading 4% above its 200-day average ($63.37)"
+    ],
+    "risk": "Lagging its sector group: +11% over the past year (excluding the last month) vs. a median of +15%, which cuts against the call.",
+    "invalidation": "A close below $63.37, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
