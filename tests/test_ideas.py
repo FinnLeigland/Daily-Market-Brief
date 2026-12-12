@@ -221,3 +221,14 @@ def test_reasons_agree_with_the_call_even_with_an_outlier():
     for t in s.index:
         above = s.loc[t, "momentum"] >= med
         assert (s.loc[t, "c_momentum"] >= 0) == above, t
+
+
+def test_a_stock_is_never_picked_for_two_sectors_on_the_same_day(scored):
+    """With every candidate on cooldown, the fallback must still skip a stock already picked today: 11 of 62 days on
+    the live site had one stock in two sectors, sometimes leaning opposite ways."""
+    everyone = set(scored.index)
+    hist = {"days": {"2026-10-01": [{"ticker": t} for t in everyone]}}
+    first = I.pick(scored, everyone, hist)
+    second = I.pick(scored, everyone, hist, taken_today={first})
+    assert second is not None and second != first
+    assert I.pick(scored, everyone, hist, taken_today=everyone) is None  # nothing left: no pick rather than a repeat
