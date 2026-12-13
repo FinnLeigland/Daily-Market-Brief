@@ -7935,6 +7935,126 @@
     "invalidation": "A close below $63.37, the 200-day moving average.",
     "ai": null
    }
+  ],
+  "2026-12-12": [
+   {
+    "date": "2026-12-12",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "lean": "down",
+    "score": -0.026,
+    "conviction": "Low",
+    "price": 127.53,
+    "etf_price": 156.07,
+    "reasons": [
+     "Trading 36% below its 200-day average ($199.70)",
+     "Lagging its sector group: -5% over the past year (excluding the last month) vs. a median of +28%"
+    ],
+    "risk": "Faster growth than its group: revenue +103% year over year vs. a median of +42%, which cuts against the call.",
+    "invalidation": "A close above $157.03, 23% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "lean": "down",
+    "score": -0.582,
+    "conviction": "Medium",
+    "price": 97.18,
+    "etf_price": 55.43,
+    "reasons": [
+     "Lagging its sector group: -42% over the past year (excluding the last month) vs. a median of -6%",
+     "Trading 35% below its 200-day average ($148.90)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +131% from here vs. a median of +27%, which cuts against the call.",
+    "invalidation": "A close above $123.35, 27% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "V",
+    "name": "Visa Inc.",
+    "lean": "up",
+    "score": 0.415,
+    "conviction": "Medium",
+    "price": 429.4,
+    "etf_price": 54.31,
+    "reasons": [
+     "Leading its sector group: +32% over the past year (excluding the last month) vs. a median of +13%",
+     "Trading 21% above its 200-day average ($355.70)",
+     "Faster growth than its group: revenue +13% year over year vs. a median of +11%"
+    ],
+    "risk": "25.1\u00d7 forward earnings, pricier than the group median of 11.8\u00d7, which cuts against the call.",
+    "invalidation": "A close below $386.01, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "LOW",
+    "name": "Lowe's Companies, Inc.",
+    "lean": "up",
+    "score": 0.211,
+    "conviction": "Low",
+    "price": 228.63,
+    "etf_price": 115.27,
+    "reasons": [
+     "18.1\u00d7 forward earnings, cheaper than the group median of 23.4\u00d7",
+     "Faster growth than its group: revenue +9% year over year vs. a median of +5%",
+     "Trading 5% above its 200-day average ($217.13)"
+    ],
+    "risk": "Lagging its sector group: -4% over the past year (excluding the last month) vs. a median of -1%, which cuts against the call.",
+    "invalidation": "A close below $217.13, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "SLB",
+    "name": "SLB N.V.",
+    "lean": "down",
+    "score": -0.613,
+    "conviction": "Medium",
+    "price": 44.11,
+    "etf_price": 58.82,
+    "reasons": [
+     "Trading 13% below its 200-day average ($50.79)",
+     "Slower growth than its group: revenue +6% year over year vs. a median of +34%",
+     "Lagging its sector group: +30% over the past year (excluding the last month) vs. a median of +44%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +40% from here vs. a median of +21%, which cuts against the call.",
+    "invalidation": "A close above $50.79, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "VTR",
+    "name": "Ventas, Inc.",
+    "lean": "up",
+    "score": 0.072,
+    "conviction": "Low",
+    "price": 88.69,
+    "etf_price": 43.57,
+    "reasons": [
+     "Faster growth than its group: revenue +22% year over year vs. a median of +12%",
+     "Leading its sector group: +19% over the past year (excluding the last month) vs. a median of +15%",
+     "More analyst upside than its group: the average target is +13% from here vs. a median of +11%"
+    ],
+    "risk": "140.8\u00d7 forward earnings, pricier than the group median of 37.6\u00d7, which cuts against the call.",
+    "invalidation": "A close below $86.94, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
