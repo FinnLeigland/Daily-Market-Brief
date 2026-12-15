@@ -5,7 +5,21 @@ import "./globals.css";
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
+// Vercel sets this on every deploy; it makes the link-preview image URLs absolute.
+const SITE = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
+  openGraph: {
+    type: "website",
+    siteName: "Daily Market Brief",
+    title: "Daily Market Brief: Macro & Equity Research Dashboard",
+    description:
+      "The economic cycle, recession risk, sector rotation and one up-or-down stock call per sector each day, every call graded after a month.",
+  },
+  twitter: { card: "summary_large_image" },
   title: {
     default: "Daily Market Brief: Macro & Equity Research Dashboard",
     template: "%s · Daily Market Brief",

@@ -31,6 +31,18 @@ export function Shell({ children, tape, watchlist, generatedAt, savedCopySince }
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
+  // While the phone menu is open: Escape closes it and the page behind it doesn't scroll.
+  useEffect(() => {
+    if (!menu) return;
+    const undo = lockScroll();
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMenu(false);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      undo();
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [menu]);
+
   return (
     <div className="min-h-dvh md:pl-60">
       {/* sidebar */}
@@ -75,7 +87,7 @@ export function Shell({ children, tape, watchlist, generatedAt, savedCopySince }
       {menu ? <div className="fixed inset-0 z-30 bg-black/50 md:hidden" onClick={() => setMenu(false)} /> : null}
 
       {/* top bar */}
-      <header className="sticky top-0 z-20 border-b border-line bg-bg/85 backdrop-blur-md">
+      <header className="sticky top-0 z-20 border-b border-line bg-bg">
         <div className="flex h-14 items-center gap-3 px-4 md:px-6">
           <button
             className="-ml-1 rounded-md p-1.5 text-ink-2 hover:bg-white/5 md:hidden"
@@ -146,20 +158,49 @@ function Logo() {
   );
 }
 
-function Updated({ generatedAt, savedCopySince }: { generatedAt: string | null; savedCopySince: string | null }) {
+// The data job runs at least once a day, weekends included; anything older means it has stopped.
+const STALE_MINUTES = 30 * 60;
+
+function Updated({
+  generatedAt,
+  savedCopySince,
+  compact = false,
+}: {
+  generatedAt: string | null;
+  savedCopySince: string | null;
+  compact?: boolean;
+}) {
   const now = useSyncExternalStore(subscribeMinute, currentMinute, () => null);
   if (!generatedAt) return <div>Waiting for the first data run</div>;
   const mins = now ? Math.max(0, Math.round((now - Date.parse(generatedAt)) / 60000)) : null;
   const age =
-    mins == null ? "" : mins < 1 ? "just now" : mins < 60 ? `${mins} min ago` : mins < 2880 ? `${Math.round(mins / 60)} hr ago` : `${Math.round(mins / 1440)} days ago`;
+    mins == null
+      ? ""
+      : mins < 1
+        ? "just now"
+        : mins < 60
+          ? `${mins} min ago`
+          : mins < 2880
+            ? `${Math.round(mins / 60)} hr ago`
+            : `${Math.round(mins / 1440)} days ago`;
+  const stale = mins != null && mins > STALE_MINUTES;
   return (
-    <div className="flex items-center gap-2">
-      <span className={`size-1.5 rounded-full ${savedCopySince ? "bg-warn" : "bg-up"}`} />
-      <span>
-        Data updated <span suppressHydrationWarning>{age}</span>
+    <div className="flex items-center gap-2" title={stale ? "The scheduled data refresh hasn't run recently" : undefined}>
+      <span className={`size-1.5 shrink-0 rounded-full ${stale ? "bg-down" : savedCopySince ? "bg-warn" : "bg-up"}`} />
+      <span className="whitespace-nowrap">
+        {compact ? "" : stale ? "Data may be out of date · " : "Data updated "}
+        <span suppressHydrationWarning>{age}</span>
       </span>
     </div>
   );
+}
+
+function lockScroll() {
+  const prev = document.body.style.overflow;
+  document.body.style.overflow = "hidden";
+  return () => {
+    document.body.style.overflow = prev;
+  };
 }
 
 function subscribeMinute(cb: () => void) {
@@ -225,7 +266,10 @@ function Palette({ onClose }: { onClose: () => void }) {
     return all.filter((i) => `${i.title} ${i.hint}`.toLowerCase().includes(s));
   }, [q, all]);
 
-  useEffect(() => input.current?.focus(), []);
+  useEffect(() => {
+    input.current?.focus();
+    return lockScroll();
+  }, []);
   useEffect(() => {
     listRef.current?.querySelector(`[data-i="${sel}"]`)?.scrollIntoView({ block: "nearest" });
   }, [sel]);
@@ -239,7 +283,7 @@ function Palette({ onClose }: { onClose: () => void }) {
   );
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center bg-black/60 px-4 pt-[14vh] backdrop-blur-sm" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex items-start justify-center bg-black/70 px-4 pt-[14vh]" onClick={onClose}>
       <div
         className="w-full max-w-lg overflow-hidden rounded-xl border border-line-2 bg-panel shadow-2xl"
         onClick={(e) => e.stopPropagation()}

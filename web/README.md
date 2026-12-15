@@ -26,7 +26,12 @@ npm run dev:local      # reads ./dev-data instead (write it with: uv run python 
 
 ## Deploy
 
-Import the repository in Vercel and set the **Root Directory** to `web`. No environment variables are needed.
-`DATA_URL` overrides where the data is read from.
+Import the repository in Vercel and set the **Root Directory** to `web`. No environment variables are needed
+(`DATA_URL` overrides where the data is read from).
+
+- `vercel.json` skips a deploy when nothing under `web/` changed since the last one (so the daily picks commits don't
+  trigger rebuilds) and never deploys the `data` branch.
+- If GitHub can't be reached during a background refresh, the last good version of each page keeps being served and
+  the refresh is retried on the next visit.
 
 Stack: Next.js 16 (App Router, Cache Components), React 19, Tailwind CSS 4, TypeScript. Charts are hand-written SVG.

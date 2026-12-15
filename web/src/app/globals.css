@@ -87,6 +87,7 @@ html.hide-warn .warn-note {
 }
 .tape-track {
   animation: tape 60s linear infinite;
+  will-change: transform;
 }
 .tape-track:hover {
   animation-play-state: paused;
