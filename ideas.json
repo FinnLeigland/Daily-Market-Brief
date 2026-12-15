@@ -7462,6 +7462,719 @@
     "invalidation": "A close below $211.41, 8% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-12-08": [
+   {
+    "date": "2026-12-08",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "lean": "down",
+    "score": -0.403,
+    "conviction": "Medium",
+    "price": 184.42,
+    "etf_price": 159.55,
+    "reasons": [
+     "72.5\u00d7 forward earnings, pricier than the group median of 21.7\u00d7",
+     "Lagging its sector group: -12% over the past year (excluding the last month) vs. a median of +23%",
+     "Less analyst upside than its group: the average target is +21% from here vs. a median of +44%"
+    ],
+    "risk": "Faster growth than its group: revenue +96% year over year vs. a median of +42%, which cuts against the call.",
+    "invalidation": "A close above $233.64, 27% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-08",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "lean": "up",
+    "score": 0.093,
+    "conviction": "Low",
+    "price": 184.42,
+    "etf_price": 56.13,
+    "reasons": [
+     "Faster growth than its group: revenue +96% year over year vs. a median of +22%",
+     "Trading 18% above its 200-day average ($156.10)"
+    ],
+    "risk": "72.5\u00d7 forward earnings, pricier than the group median of 21.7\u00d7, which cuts against the call.",
+    "invalidation": "A close below $156.10, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-08",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "lean": "down",
+    "score": -0.12,
+    "conviction": "Low",
+    "price": 311.53,
+    "etf_price": 56.37,
+    "reasons": [
+     "Lagging its sector group: +8% over the past year (excluding the last month) vs. a median of +10%",
+     "Slower growth than its group: revenue +10% year over year vs. a median of +11%",
+     "Less analyst upside than its group: the average target is +20% from here vs. a median of +21%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $323.62, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-08",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "SBUX",
+    "name": "Starbucks Corporation",
+    "lean": "up",
+    "score": 0.102,
+    "conviction": "Low",
+    "price": 108.55,
+    "etf_price": 117.19,
+    "reasons": [
+     "Leading its sector group: +26% over the past year (excluding the last month) vs. a median of -4%",
+     "Trading 8% above its 200-day average ($100.38)"
+    ],
+    "risk": "Slower growth than its group: revenue -4% year over year vs. a median of +5%, which cuts against the call.",
+    "invalidation": "A close below $100.38, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-08",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "MPC",
+    "name": "Marathon Petroleum Corporation",
+    "lean": "up",
+    "score": 1.365,
+    "conviction": "High",
+    "price": 362.08,
+    "etf_price": 62.66,
+    "reasons": [
+     "Leading its sector group: +98% over the past year (excluding the last month) vs. a median of +45%",
+     "More analyst upside than its group: the average target is +21% from here vs. a median of +15%",
+     "Trading 15% above its 200-day average ($314.29)"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $314.29, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-08",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "O",
+    "name": "Realty Income Corporation",
+    "lean": "down",
+    "score": -0.423,
+    "conviction": "Medium",
+    "price": 59.26,
+    "etf_price": 44.07,
+    "reasons": [
+     "Lagging its sector group: +6% over the past year (excluding the last month) vs. a median of +13%",
+     "Trading 1% below its 200-day average ($59.77)",
+     "Slower growth than its group: revenue +10% year over year vs. a median of +12%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $59.77, the 200-day moving average.",
+    "ai": null
+   }
+  ],
+  "2026-12-09": [
+   {
+    "date": "2026-12-09",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "lean": "up",
+    "score": 0.741,
+    "conviction": "Medium",
+    "price": 437.85,
+    "etf_price": 160.87,
+    "reasons": [
+     "Leading its sector group: +130% over the past year (excluding the last month) vs. a median of +27%"
+    ],
+    "risk": "24.9\u00d7 forward earnings, pricier than the group median of 22.4\u00d7, which cuts against the call.",
+    "invalidation": "A close below $292.39, 33% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "lean": "up",
+    "score": 0.27,
+    "conviction": "Low",
+    "price": 257.55,
+    "etf_price": 56.53,
+    "reasons": [
+     "Leading its sector group: +18% over the past year (excluding the last month) vs. a median of -5%"
+    ],
+    "risk": "Slower growth than its group: revenue +12% year over year vs. a median of +22%, which cuts against the call.",
+    "invalidation": "A close below $248.21, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "MS",
+    "name": "Morgan Stanley",
+    "lean": "down",
+    "score": -0.275,
+    "conviction": "Low",
+    "price": 168.44,
+    "etf_price": 56.2,
+    "reasons": [
+     "Lagging its sector group: +8% over the past year (excluding the last month) vs. a median of +12%",
+     "Trading 12% below its 200-day average ($192.44)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +25% from here vs. a median of +21%, which cuts against the call.",
+    "invalidation": "A close above $190.43, 13% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "BKNG",
+    "name": "Booking Holdings Inc.",
+    "lean": "down",
+    "score": -0.278,
+    "conviction": "Low",
+    "price": 155.42,
+    "etf_price": 116.71,
+    "reasons": [
+     "Trading 10% below its 200-day average ($172.20)",
+     "Lagging its sector group: -20% over the past year (excluding the last month) vs. a median of +0%",
+     "Slower growth than its group: revenue -1% year over year vs. a median of +5%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +38% from here vs. a median of +7%, which cuts against the call.",
+    "invalidation": "A close above $172.20, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "lean": "up",
+    "score": 0.983,
+    "conviction": "High",
+    "price": 249.67,
+    "etf_price": 62.82,
+    "reasons": [
+     "Leading its sector group: +86% over the past year (excluding the last month) vs. a median of +45%",
+     "Trading 18% above its 200-day average ($210.76)",
+     "8.2\u00d7 forward earnings, cheaper than the group median of 12.4\u00d7"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $213.49, 14% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-09",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "PSA",
+    "name": "Public Storage",
+    "lean": "up",
+    "score": 0.444,
+    "conviction": "Medium",
+    "price": 335.93,
+    "etf_price": 44.2,
+    "reasons": [
+     "Leading its sector group: +31% over the past year (excluding the last month) vs. a median of +14%",
+     "Trading 10% above its 200-day average ($305.58)"
+    ],
+    "risk": "Less analyst upside than its group: the average target is +3% from here vs. a median of +11%, which cuts against the call.",
+    "invalidation": "A close below $305.58, the 200-day moving average.",
+    "ai": null
+   }
+  ],
+  "2026-12-10": [
+   {
+    "date": "2026-12-10",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "lean": "down",
+    "score": -0.252,
+    "conviction": "Low",
+    "price": 341.43,
+    "etf_price": 154.2,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +2% from here vs. a median of +50%",
+     "Slower growth than its group: revenue +12% year over year vs. a median of +42%",
+     "32.3\u00d7 forward earnings, pricier than the group median of 21.2\u00d7"
+    ],
+    "risk": "Trading 11% above its 200-day average ($308.22), which cuts against the call.",
+    "invalidation": "A close above $378.58, 11% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-10",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "lean": "up",
+    "score": 0.273,
+    "conviction": "Low",
+    "price": 341.43,
+    "etf_price": 54.71,
+    "reasons": [
+     "Leading its sector group: +26% over the past year (excluding the last month) vs. a median of -5%",
+     "Trading 11% above its 200-day average ($308.22)"
+    ],
+    "risk": "Less analyst upside than its group: the average target is +2% from here vs. a median of +30%, which cuts against the call.",
+    "invalidation": "A close below $308.22, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-10",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "MA",
+    "name": "Mastercard Incorporated",
+    "lean": "up",
+    "score": 0.113,
+    "conviction": "Low",
+    "price": 663.34,
+    "etf_price": 54.67,
+    "reasons": [
+     "Trading 20% above its 200-day average ($552.31)",
+     "Leading its sector group: +23% over the past year (excluding the last month) vs. a median of +15%",
+     "Faster growth than its group: revenue +14% year over year vs. a median of +11%"
+    ],
+    "risk": "28.6\u00d7 forward earnings, pricier than the group median of 11.9\u00d7, which cuts against the call.",
+    "invalidation": "A close below $595.65, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-10",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "lean": "down",
+    "score": -0.21,
+    "conviction": "Low",
+    "price": 283.32,
+    "etf_price": 114.36,
+    "reasons": [
+     "Lagging its sector group: -7% over the past year (excluding the last month) vs. a median of +1%",
+     "Slower growth than its group: revenue +1% year over year vs. a median of +5%",
+     "Less analyst upside than its group: the average target is +5% from here vs. a median of +9%"
+    ],
+    "risk": "20.8\u00d7 forward earnings, cheaper than the group median of 23.1\u00d7, which cuts against the call.",
+    "invalidation": "A close above $308.72, 9% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-10",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "XOM",
+    "name": "ExxonMobil Holdings Corporation",
+    "lean": "down",
+    "score": -0.206,
+    "conviction": "Low",
+    "price": 161.01,
+    "etf_price": 61.79,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +15% from here vs. a median of +16%",
+     "Trading 3% above its 200-day average ($155.81)",
+     "Lagging its sector group: +42% over the past year (excluding the last month) vs. a median of +45%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $180.03, 12% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-10",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "AMT",
+    "name": "American Tower Corporation",
+    "lean": "down",
+    "score": -0.204,
+    "conviction": "Low",
+    "price": 188.02,
+    "etf_price": 43.37,
+    "reasons": [
+     "Slower growth than its group: revenue +2% year over year vs. a median of +12%",
+     "Lagging its sector group: +10% over the past year (excluding the last month) vs. a median of +15%"
+    ],
+    "risk": "26.9\u00d7 forward earnings, cheaper than the group median of 37.5\u00d7, which cuts against the call.",
+    "invalidation": "A close above $211.43, 12% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
+  ],
+  "2026-12-11": [
+   {
+    "date": "2026-12-11",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "lean": "up",
+    "score": 0.211,
+    "conviction": "Low",
+    "price": 439.82,
+    "etf_price": 156.07,
+    "reasons": [
+     "Trading 47% above its 200-day average ($299.60)",
+     "Leading its sector group: +73% over the past year (excluding the last month) vs. a median of +28%"
+    ],
+    "risk": "89.3\u00d7 forward earnings, pricier than the group median of 21.7\u00d7, which cuts against the call.",
+    "invalidation": "A close below $334.40, 24% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "lean": "up",
+    "score": 0.43,
+    "conviction": "Medium",
+    "price": 439.91,
+    "etf_price": 55.43,
+    "reasons": [
+     "Leading its sector group: +10% over the past year (excluding the last month) vs. a median of -6%",
+     "More analyst upside than its group: the average target is +45% from here vs. a median of +27%",
+     "18.2\u00d7 forward earnings, cheaper than the group median of 21.2\u00d7"
+    ],
+    "risk": "Slower growth than its group: revenue +19% year over year vs. a median of +22%, which cuts against the call.",
+    "invalidation": "A close below $373.76, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "lean": "up",
+    "score": 0.034,
+    "conviction": "Low",
+    "price": 792.53,
+    "etf_price": 54.31,
+    "reasons": [
+     "Faster growth than its group: revenue +23% year over year vs. a median of +11%",
+     "10.7\u00d7 forward earnings, cheaper than the group median of 11.8\u00d7"
+    ],
+    "risk": "Lagging its sector group: +6% over the past year (excluding the last month) vs. a median of +13%, which cuts against the call.",
+    "invalidation": "A close below $676.06, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "HLT",
+    "name": "Hilton Worldwide Holdings Inc.",
+    "lean": "up",
+    "score": 0.528,
+    "conviction": "Medium",
+    "price": 365.18,
+    "etf_price": 115.27,
+    "reasons": [
+     "Leading its sector group: +39% over the past year (excluding the last month) vs. a median of -1%",
+     "Trading 11% above its 200-day average ($329.58)"
+    ],
+    "risk": "34.9\u00d7 forward earnings, pricier than the group median of 23.4\u00d7, which cuts against the call.",
+    "invalidation": "A close below $329.58, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "lean": "down",
+    "score": -0.003,
+    "conviction": "Low",
+    "price": 128.37,
+    "etf_price": 58.82,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +20% from here vs. a median of +21%",
+     "Slower growth than its group: revenue +29% year over year vs. a median of +34%"
+    ],
+    "risk": "Trading 3% above its 200-day average ($124.54), which cuts against the call.",
+    "invalidation": "A close above $146.07, 14% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-11",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "VMRK",
+    "name": "Vivmark Residential",
+    "lean": "up",
+    "score": 0.306,
+    "conviction": "Low",
+    "price": 66.17,
+    "etf_price": 43.57,
+    "reasons": [
+     "Faster growth than its group: revenue +55% year over year vs. a median of +12%",
+     "Trading 4% above its 200-day average ($63.37)"
+    ],
+    "risk": "Lagging its sector group: +11% over the past year (excluding the last month) vs. a median of +15%, which cuts against the call.",
+    "invalidation": "A close below $63.37, the 200-day moving average.",
+    "ai": null
+   }
+  ],
+  "2026-12-12": [
+   {
+    "date": "2026-12-12",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "lean": "down",
+    "score": -0.026,
+    "conviction": "Low",
+    "price": 127.53,
+    "etf_price": 156.07,
+    "reasons": [
+     "Trading 36% below its 200-day average ($199.70)",
+     "Lagging its sector group: -5% over the past year (excluding the last month) vs. a median of +28%"
+    ],
+    "risk": "Faster growth than its group: revenue +103% year over year vs. a median of +42%, which cuts against the call.",
+    "invalidation": "A close above $157.03, 23% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "lean": "down",
+    "score": -0.582,
+    "conviction": "Medium",
+    "price": 97.18,
+    "etf_price": 55.43,
+    "reasons": [
+     "Lagging its sector group: -42% over the past year (excluding the last month) vs. a median of -6%",
+     "Trading 35% below its 200-day average ($148.90)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +131% from here vs. a median of +27%, which cuts against the call.",
+    "invalidation": "A close above $123.35, 27% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "V",
+    "name": "Visa Inc.",
+    "lean": "up",
+    "score": 0.415,
+    "conviction": "Medium",
+    "price": 429.4,
+    "etf_price": 54.31,
+    "reasons": [
+     "Leading its sector group: +32% over the past year (excluding the last month) vs. a median of +13%",
+     "Trading 21% above its 200-day average ($355.70)",
+     "Faster growth than its group: revenue +13% year over year vs. a median of +11%"
+    ],
+    "risk": "25.1\u00d7 forward earnings, pricier than the group median of 11.8\u00d7, which cuts against the call.",
+    "invalidation": "A close below $386.01, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "LOW",
+    "name": "Lowe's Companies, Inc.",
+    "lean": "up",
+    "score": 0.211,
+    "conviction": "Low",
+    "price": 228.63,
+    "etf_price": 115.27,
+    "reasons": [
+     "18.1\u00d7 forward earnings, cheaper than the group median of 23.4\u00d7",
+     "Faster growth than its group: revenue +9% year over year vs. a median of +5%",
+     "Trading 5% above its 200-day average ($217.13)"
+    ],
+    "risk": "Lagging its sector group: -4% over the past year (excluding the last month) vs. a median of -1%, which cuts against the call.",
+    "invalidation": "A close below $217.13, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "SLB",
+    "name": "SLB N.V.",
+    "lean": "down",
+    "score": -0.613,
+    "conviction": "Medium",
+    "price": 44.11,
+    "etf_price": 58.82,
+    "reasons": [
+     "Trading 13% below its 200-day average ($50.79)",
+     "Slower growth than its group: revenue +6% year over year vs. a median of +34%",
+     "Lagging its sector group: +30% over the past year (excluding the last month) vs. a median of +44%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +40% from here vs. a median of +21%, which cuts against the call.",
+    "invalidation": "A close above $50.79, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-12",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "VTR",
+    "name": "Ventas, Inc.",
+    "lean": "up",
+    "score": 0.072,
+    "conviction": "Low",
+    "price": 88.69,
+    "etf_price": 43.57,
+    "reasons": [
+     "Faster growth than its group: revenue +22% year over year vs. a median of +12%",
+     "Leading its sector group: +19% over the past year (excluding the last month) vs. a median of +15%",
+     "More analyst upside than its group: the average target is +13% from here vs. a median of +11%"
+    ],
+    "risk": "140.8\u00d7 forward earnings, pricier than the group median of 37.6\u00d7, which cuts against the call.",
+    "invalidation": "A close below $86.94, the 200-day moving average.",
+    "ai": null
+   }
+  ],
+  "2026-12-13": [
+   {
+    "date": "2026-12-13",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "lean": "down",
+    "score": -0.258,
+    "conviction": "Low",
+    "price": 54.65,
+    "etf_price": 156.07,
+    "reasons": [
+     "Trading 38% below its 200-day average ($88.33)",
+     "30.5\u00d7 forward earnings, pricier than the group median of 21.7\u00d7",
+     "Slower growth than its group: revenue +21% year over year vs. a median of +42%"
+    ],
+    "risk": "Leading its sector group: +53% over the past year (excluding the last month) vs. a median of +28%, which cuts against the call.",
+    "invalidation": "A close above $75.23, 38% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-13",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "lean": "down",
+    "score": -0.099,
+    "conviction": "Low",
+    "price": 268.85,
+    "etf_price": 55.43,
+    "reasons": [
+     "Trading 20% below its 200-day average ($334.56)",
+     "Lagging its sector group: -8% over the past year (excluding the last month) vs. a median of -6%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +46% from here vs. a median of +27%, which cuts against the call.",
+    "invalidation": "A close above $309.17, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-13",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "BAC",
+    "name": "Bank of America Corporation",
+    "lean": "down",
+    "score": -0.768,
+    "conviction": "Medium",
+    "price": 45.33,
+    "etf_price": 54.31,
+    "reasons": [
+     "Lagging its sector group: -5% over the past year (excluding the last month) vs. a median of +13%",
+     "Slower growth than its group: revenue +3% year over year vs. a median of +11%",
+     "Trading 16% below its 200-day average ($53.68)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +36% from here vs. a median of +27%, which cuts against the call.",
+    "invalidation": "A close above $49.77, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-13",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "HD",
+    "name": "The Home Depot, Inc.",
+    "lean": "up",
+    "score": 0.146,
+    "conviction": "Low",
+    "price": 346.02,
+    "etf_price": 115.27,
+    "reasons": [
+     "Trading 6% above its 200-day average ($324.99)",
+     "Leading its sector group: +2% over the past year (excluding the last month) vs. a median of -1%",
+     "22.1\u00d7 forward earnings, cheaper than the group median of 23.4\u00d7"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $324.99, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-13",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "CVX",
+    "name": "Chevron Corporation",
+    "lean": "up",
+    "score": 0.15,
+    "conviction": "Low",
+    "price": 198.47,
+    "etf_price": 58.82,
+    "reasons": [
+     "More analyst upside than its group: the average target is +23% from here vs. a median of +21%",
+     "Trading 1% above its 200-day average ($195.59)"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $195.59, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-13",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "PLD",
+    "name": "Prologis, Inc.",
+    "lean": "down",
+    "score": -0.349,
+    "conviction": "Low",
+    "price": 125.28,
+    "etf_price": 43.57,
+    "reasons": [
+     "Trading 8% below its 200-day average ($135.57)",
+     "Lagging its sector group: +3% over the past year (excluding the last month) vs. a median of +15%",
+     "Slower growth than its group: revenue +10% year over year vs. a median of +12%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +22% from here vs. a median of +11%, which cuts against the call.",
+    "invalidation": "A close above $135.57, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
