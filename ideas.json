@@ -8534,6 +8534,125 @@
     "invalidation": "A close below $207.48, the 200-day moving average.",
     "ai": null
    }
+  ],
+  "2026-12-18": [
+   {
+    "date": "2026-12-18",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "lean": "up",
+    "score": 0.886,
+    "conviction": "High",
+    "price": 505.0,
+    "etf_price": 167.2,
+    "reasons": [
+     "Leading its sector group: +168% over the past year (excluding the last month) vs. a median of +30%",
+     "Trading 12% above its 200-day average ($452.31)"
+    ],
+    "risk": "28.7\u00d7 forward earnings, pricier than the group median of 25.2\u00d7, which cuts against the call.",
+    "invalidation": "A close below $452.31, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-18",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "lean": "up",
+    "score": 0.4,
+    "conviction": "Low",
+    "price": 265.98,
+    "etf_price": 58.93,
+    "reasons": [
+     "Leading its sector group: +21% over the past year (excluding the last month) vs. a median of -5%",
+     "Trading 7% above its 200-day average ($249.72)"
+    ],
+    "risk": "Slower growth than its group: revenue +12% year over year vs. a median of +22%, which cuts against the call.",
+    "invalidation": "A close below $249.72, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-18",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "BRK-B",
+    "name": "Berkshire Hathaway Inc.",
+    "lean": "down",
+    "score": -0.157,
+    "conviction": "Low",
+    "price": 577.47,
+    "etf_price": 55.26,
+    "reasons": [
+     "25.3\u00d7 forward earnings, pricier than the group median of 12.2\u00d7",
+     "Less analyst upside than its group: the average target is -2% from here vs. a median of +23%"
+    ],
+    "risk": "Trading 13% above its 200-day average ($509.65), which cuts against the call.",
+    "invalidation": "A close above $615.60, 7% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-18",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "lean": "up",
+    "score": 0.969,
+    "conviction": "High",
+    "price": 265.98,
+    "etf_price": 118.2,
+    "reasons": [
+     "Leading its sector group: +21% over the past year (excluding the last month) vs. a median of -6%",
+     "More analyst upside than its group: the average target is +23% from here vs. a median of +9%",
+     "Faster growth than its group: revenue +12% year over year vs. a median of +5%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close below $249.72, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-18",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "MPC",
+    "name": "Marathon Petroleum Corporation",
+    "lean": "up",
+    "score": 1.667,
+    "conviction": "High",
+    "price": 363.23,
+    "etf_price": 60.03,
+    "reasons": [
+     "Leading its sector group: +117% over the past year (excluding the last month) vs. a median of +44%",
+     "Trading 13% above its 200-day average ($320.16)",
+     "Faster growth than its group: revenue +61% year over year vs. a median of +34%"
+    ],
+    "risk": "Less analyst upside than its group: the average target is +17% from here vs. a median of +18%, which cuts against the call.",
+    "invalidation": "A close below $320.16, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-18",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "O",
+    "name": "Realty Income Corporation",
+    "lean": "down",
+    "score": -0.439,
+    "conviction": "Medium",
+    "price": 59.01,
+    "etf_price": 44.78,
+    "reasons": [
+     "Trading 1% below its 200-day average ($59.58)",
+     "Slower growth than its group: revenue +10% year over year vs. a median of +12%",
+     "Lagging its sector group: +6% over the past year (excluding the last month) vs. a median of +11%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $59.58, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
