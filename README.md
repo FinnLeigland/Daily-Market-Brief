@@ -86,6 +86,17 @@ uv run streamlit run app.py
 
 Without uv: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/streamlit run app.py`.
 
+## Web version (Next.js on Vercel)
+
+A faster front end for the daily pages lives in [`web/`](web/README.md): Next.js, React and Tailwind, with hand-written
+SVG charts. It doesn't call any data provider itself. `.github/workflows/web-data.yml` runs the same Python models on
+GitHub's servers every 15 minutes during market hours and publishes one JSON file per page to the `data` branch; the
+site prerenders every page from those files and refreshes them in the background every 5 minutes. To deploy it, import
+the repo in Vercel with **Root Directory** set to `web`.
+
+So far it covers the landing page, the daily brief, Macro, Sector Rotation and the Equity Screen. The other tabs are
+still on the Streamlit version.
+
 ## Publish it (Streamlit Community Cloud)
 
 1. Push the project to a GitHub repo. Personal files (`journal.json`, `progress.json`, `.streamlit/secrets.toml`)
@@ -129,7 +140,7 @@ Without uv: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt 
 ## Development
 
 ```bash
-uv run pytest            # 184 offline tests: equity screen, backtest and grading, valuation, risk, move detection, regimes, recession model, backtests (incl. look-ahead checks), alert rules, AI parsing, industry concentration, outage handling
+uv run pytest            # 188 offline tests: equity screen, backtest and grading, valuation, risk, move detection, regimes, recession model, backtests (incl. look-ahead checks), alert rules, AI parsing, industry concentration, outage handling
 uv run ruff check .      # lint
 uv run ruff format .     # format
 uv add <package>         # add a dependency (updates pyproject.toml and uv.lock)
@@ -158,6 +169,8 @@ checks for updates weekly once the repo is on GitHub, with `yfinance` in its own
 - `snapshot.py`, `scripts/build_snapshot.py`: saved copies of Yahoo data, and the hourly bundle that backs up the live site
 - `config.py`: tickers, sectors, presets, glossary
 - `theme.py`, `style.css`: dark theme and chart styling
+- `web_export.py`, `scripts/export_web.py`: the JSON data behind the Next.js site (run by `web-data.yml`)
+- `web/`: the Next.js site (see `web/README.md`)
 - `tests/`: pytest suite (runs offline on synthetic data)
 
 *For education only, not investment advice.*
