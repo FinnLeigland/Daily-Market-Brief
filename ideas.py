@@ -206,15 +206,18 @@ def last_featured(hist: dict, ticker: str) -> str:
     return max(dates, default="0000-00-00")
 
 
-def pick(scored: pd.DataFrame, exclude: set[str], hist: dict) -> str | None:
-    """The strongest-scoring candidate (either direction) that isn't excluded; if all are, the least recently featured."""
+def pick(scored: pd.DataFrame, exclude: set[str], hist: dict, taken_today: set[str] = frozenset()) -> str | None:
+    """The strongest-scoring candidate (either direction) that isn't excluded. If all are on cooldown, the least
+    recently featured one, but never a stock already picked today for another sector (Tech and AI share many
+    names, and the same stock can lean opposite ways against two different peer groups)."""
     if scored.empty:
         return None
     ranked = scored.assign(strength=scored["score"].abs()).sort_values("strength", ascending=False)
     for t in ranked.index:
-        if t not in exclude:
+        if t not in exclude and t not in taken_today:
             return t
-    return min(ranked.index, key=lambda t: last_featured(hist, t))
+    free = [t for t in ranked.index if t not in taken_today]
+    return min(free, key=lambda t: last_featured(hist, t)) if free else None
 
 
 def make_idea(sector: dict, ticker: str, scored: pd.DataFrame, etf_price: float, today: str) -> dict:
