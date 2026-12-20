@@ -8772,6 +8772,126 @@
     "invalidation": "A close below $303.76, the 200-day moving average.",
     "ai": null
    }
+  ],
+  "2026-12-20": [
+   {
+    "date": "2026-12-20",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "lean": "up",
+    "score": 0.345,
+    "conviction": "Low",
+    "price": 487.45,
+    "etf_price": 168.27,
+    "reasons": [
+     "Trading 59% above its 200-day average ($307.11)",
+     "Leading its sector group: +85% over the past year (excluding the last month) vs. a median of +30%"
+    ],
+    "risk": "98.9\u00d7 forward earnings, pricier than the group median of 25.4\u00d7, which cuts against the call.",
+    "invalidation": "A close below $370.22, 24% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-20",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "lean": "up",
+    "score": 0.279,
+    "conviction": "Low",
+    "price": 452.15,
+    "etf_price": 59.18,
+    "reasons": [
+     "Leading its sector group: +7% over the past year (excluding the last month) vs. a median of -5%",
+     "More analyst upside than its group: the average target is +40% from here vs. a median of +21%",
+     "18.7\u00d7 forward earnings, cheaper than the group median of 22.1\u00d7"
+    ],
+    "risk": "Trading 1% above its 200-day average ($447.95), which cuts against the call.",
+    "invalidation": "A close below $447.95, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-20",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "MA",
+    "name": "Mastercard Incorporated",
+    "lean": "up",
+    "score": 0.183,
+    "conviction": "Low",
+    "price": 654.8,
+    "etf_price": 54.91,
+    "reasons": [
+     "Trading 18% above its 200-day average ($556.27)",
+     "Leading its sector group: +15% over the past year (excluding the last month) vs. a median of +7%",
+     "Faster growth than its group: revenue +14% year over year vs. a median of +11%"
+    ],
+    "risk": "28.2\u00d7 forward earnings, pricier than the group median of 12.1\u00d7, which cuts against the call.",
+    "invalidation": "A close below $588.77, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-20",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "lean": "down",
+    "score": -0.195,
+    "conviction": "Low",
+    "price": 282.6,
+    "etf_price": 117.67,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +6% from here vs. a median of +10%",
+     "Lagging its sector group: -12% over the past year (excluding the last month) vs. a median of -6%",
+     "Slower growth than its group: revenue +1% year over year vs. a median of +5%"
+    ],
+    "risk": "20.7\u00d7 forward earnings, cheaper than the group median of 24.4\u00d7, which cuts against the call.",
+    "invalidation": "A close above $307.89, 9% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-20",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "XOM",
+    "name": "ExxonMobil Holdings Corporation",
+    "lean": "down",
+    "score": -0.212,
+    "conviction": "Low",
+    "price": 154.31,
+    "etf_price": 60.05,
+    "reasons": [
+     "Trading 1% below its 200-day average ($155.86)",
+     "Lagging its sector group: +40% over the past year (excluding the last month) vs. a median of +44%",
+     "12.7\u00d7 forward earnings, pricier than the group median of 11.9\u00d7"
+    ],
+    "risk": "More analyst upside than its group: the average target is +19% from here vs. a median of +18%, which cuts against the call.",
+    "invalidation": "A close above $155.86, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-20",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "AMT",
+    "name": "American Tower Corporation",
+    "lean": "down",
+    "score": -0.097,
+    "conviction": "Low",
+    "price": 198.26,
+    "etf_price": 44.3,
+    "reasons": [
+     "Slower growth than its group: revenue +2% year over year vs. a median of +12%",
+     "Lagging its sector group: +8% over the past year (excluding the last month) vs. a median of +11%"
+    ],
+    "risk": "Trading 13% above its 200-day average ($176.22), which cuts against the call.",
+    "invalidation": "A close above $223.02, 12% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
   ]
  }
 }
