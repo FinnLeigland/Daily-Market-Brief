@@ -8892,6 +8892,123 @@
     "invalidation": "A close above $223.02, 12% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-12-21": [
+   {
+    "date": "2026-12-21",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "lean": "down",
+    "score": -0.11,
+    "conviction": "Low",
+    "price": 141.08,
+    "etf_price": 168.02,
+    "reasons": [
+     "Trading 29% below its 200-day average ($198.23)",
+     "Lagging its sector group: -16% over the past year (excluding the last month) vs. a median of +27%"
+    ],
+    "risk": "Faster growth than its group: revenue +103% year over year vs. a median of +42%, which cuts against the call.",
+    "invalidation": "A close above $174.55, 24% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-21",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "lean": "down",
+    "score": -0.338,
+    "conviction": "Low",
+    "price": 121.3,
+    "etf_price": 59.48,
+    "reasons": [
+     "Lagging its sector group: -38% over the past year (excluding the last month) vs. a median of -10%",
+     "Trading 18% below its 200-day average ($147.83)"
+    ],
+    "risk": "More analyst upside than its group: the average target is +68% from here vs. a median of +19%, which cuts against the call.",
+    "invalidation": "A close above $147.83, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-21",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "lean": "down",
+    "score": -0.079,
+    "conviction": "Low",
+    "price": 305.98,
+    "etf_price": 54.92,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +22% from here vs. a median of +23%",
+     "Slower growth than its group: revenue +10% year over year vs. a median of +11%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $323.91, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-21",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "HLT",
+    "name": "Hilton Worldwide Holdings Inc.",
+    "lean": "up",
+    "score": 0.272,
+    "conviction": "Low",
+    "price": 350.56,
+    "etf_price": 117.88,
+    "reasons": [
+     "Leading its sector group: +26% over the past year (excluding the last month) vs. a median of -6%",
+     "Trading 6% above its 200-day average ($331.00)"
+    ],
+    "risk": "33.5\u00d7 forward earnings, pricier than the group median of 24.4\u00d7, which cuts against the call.",
+    "invalidation": "A close below $331.00, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-21",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "COP",
+    "name": "ConocoPhillips",
+    "lean": "up",
+    "score": 0.072,
+    "conviction": "Low",
+    "price": 132.54,
+    "etf_price": 60.65,
+    "reasons": [
+     "Trading 6% above its 200-day average ($124.92)",
+     "Leading its sector group: +51% over the past year (excluding the last month) vs. a median of +48%"
+    ],
+    "risk": "Slower growth than its group: revenue +29% year over year vs. a median of +34%, which cuts against the call.",
+    "invalidation": "A close below $124.92, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-21",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "VMRK",
+    "name": "AvalonBay Communities, Inc.",
+    "lean": "down",
+    "score": -0.124,
+    "conviction": "Low",
+    "price": 66.35,
+    "etf_price": 44.04,
+    "reasons": [
+     "164.9\u00d7 forward earnings, pricier than the group median of 36.9\u00d7",
+     "Lagging its sector group: +6% over the past year (excluding the last month) vs. a median of +10%",
+     "Less analyst upside than its group: the average target is +10% from here vs. a median of +10%"
+    ],
+    "risk": "Faster growth than its group: revenue +55% year over year vs. a median of +12%, which cuts against the call.",
+    "invalidation": "A close above $72.28, 9% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
   ]
  }
 }
