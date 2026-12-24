@@ -9247,6 +9247,126 @@
     "invalidation": "A close above $134.19, the 200-day moving average.",
     "ai": null
    }
+  ],
+  "2026-12-24": [
+   {
+    "date": "2026-12-24",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "lean": "down",
+    "score": -0.03,
+    "conviction": "Low",
+    "price": 132.59,
+    "etf_price": 167.38,
+    "reasons": [
+     "Less analyst upside than its group: the average target is -3% from here vs. a median of +30%",
+     "Slower growth than its group: revenue +24% year over year vs. a median of +42%",
+     "Lagging its sector group: +23% over the past year (excluding the last month) vs. a median of +27%"
+    ],
+    "risk": "Trading 25% above its 200-day average ($106.18), which cuts against the call.",
+    "invalidation": "A close above $155.46, 17% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-24",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "lean": "down",
+    "score": -0.937,
+    "conviction": "High",
+    "price": 393.7,
+    "etf_price": 59.81,
+    "reasons": [
+     "182.2\u00d7 forward earnings, pricier than the group median of 22.8\u00d7",
+     "Slower growth than its group: revenue -0% year over year vs. a median of +22%",
+     "Lagging its sector group: -21% over the past year (excluding the last month) vs. a median of -11%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $476.04, 21% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-24",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "lean": "up",
+    "score": 0.134,
+    "conviction": "Low",
+    "price": 820.1,
+    "etf_price": 56.03,
+    "reasons": [
+     "Faster growth than its group: revenue +23% year over year vs. a median of +11%",
+     "More analyst upside than its group: the average target is +23% from here vs. a median of +21%",
+     "11.0\u00d7 forward earnings, cheaper than the group median of 12.3\u00d7"
+    ],
+    "risk": "Lagging its sector group: -9% over the past year (excluding the last month) vs. a median of -2%, which cuts against the call.",
+    "invalidation": "A close below $699.51, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-24",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "MAR",
+    "name": "Marriott International, Inc.",
+    "lean": "up",
+    "score": 0.625,
+    "conviction": "Medium",
+    "price": 405.02,
+    "etf_price": 118.99,
+    "reasons": [
+     "Leading its sector group: +34% over the past year (excluding the last month) vs. a median of +1%",
+     "Trading 9% above its 200-day average ($370.74)",
+     "Faster growth than its group: revenue +11% year over year vs. a median of +5%"
+    ],
+    "risk": "29.9\u00d7 forward earnings, pricier than the group median of 24.7\u00d7, which cuts against the call.",
+    "invalidation": "A close below $370.74, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-24",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "EOG",
+    "name": "EOG Resources, Inc.",
+    "lean": "down",
+    "score": -0.01,
+    "conviction": "Low",
+    "price": 148.3,
+    "etf_price": 62.09,
+    "reasons": [
+     "Less analyst upside than its group: the average target is +11% from here vs. a median of +14%",
+     "Trading 5% above its 200-day average ($141.57)"
+    ],
+    "risk": "8.9\u00d7 forward earnings, cheaper than the group median of 12.6\u00d7, which cuts against the call.",
+    "invalidation": "A close above $168.01, 13% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-24",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "VTR",
+    "name": "Ventas, Inc.",
+    "lean": "up",
+    "score": 0.045,
+    "conviction": "Low",
+    "price": 92.65,
+    "etf_price": 45.1,
+    "reasons": [
+     "Faster growth than its group: revenue +22% year over year vs. a median of +12%",
+     "More analyst upside than its group: the average target is +8% from here vs. a median of +8%"
+    ],
+    "risk": "147.1\u00d7 forward earnings, pricier than the group median of 37.8\u00d7, which cuts against the call.",
+    "invalidation": "A close below $87.19, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
