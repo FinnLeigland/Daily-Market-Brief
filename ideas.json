@@ -9486,6 +9486,123 @@
     "invalidation": "A close below $240.15, 10% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2026-12-26": [
+   {
+    "date": "2026-12-26",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "lean": "up",
+    "score": 0.357,
+    "conviction": "Low",
+    "price": 481.1,
+    "etf_price": 167.56,
+    "reasons": [
+     "Leading its sector group: +92% over the past year (excluding the last month) vs. a median of +27%"
+    ],
+    "risk": "27.3\u00d7 forward earnings, pricier than the group median of 24.6\u00d7, which cuts against the call.",
+    "invalidation": "A close below $458.08, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-26",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "lean": "up",
+    "score": 0.333,
+    "conviction": "Low",
+    "price": 274.21,
+    "etf_price": 59.82,
+    "reasons": [
+     "Leading its sector group: +9% over the past year (excluding the last month) vs. a median of -11%",
+     "Trading 9% above its 200-day average ($250.89)"
+    ],
+    "risk": "Slower growth than its group: revenue +12% year over year vs. a median of +22%, which cuts against the call.",
+    "invalidation": "A close below $250.89, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-26",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "BLK",
+    "name": "BlackRock, Inc.",
+    "lean": "up",
+    "score": 0.468,
+    "conviction": "Medium",
+    "price": 1142.03,
+    "etf_price": 56.1,
+    "reasons": [
+     "Faster growth than its group: revenue +19% year over year vs. a median of +11%",
+     "Leading its sector group: +7% over the past year (excluding the last month) vs. a median of -2%",
+     "Trading 7% above its 200-day average ($1,067.35)"
+    ],
+    "risk": "17.8\u00d7 forward earnings, pricier than the group median of 12.3\u00d7, which cuts against the call.",
+    "invalidation": "A close below $1,067.35, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-26",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "SBUX",
+    "name": "Starbucks Corporation",
+    "lean": "up",
+    "score": 0.092,
+    "conviction": "Low",
+    "price": 106.66,
+    "etf_price": 119.01,
+    "reasons": [
+     "Leading its sector group: +30% over the past year (excluding the last month) vs. a median of +1%",
+     "Trading 6% above its 200-day average ($100.83)"
+    ],
+    "risk": "Slower growth than its group: revenue -4% year over year vs. a median of +5%, which cuts against the call.",
+    "invalidation": "A close below $100.83, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2026-12-26",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "KMI",
+    "name": "Kinder Morgan, Inc.",
+    "lean": "down",
+    "score": -0.903,
+    "conviction": "High",
+    "price": 34.06,
+    "etf_price": 62.08,
+    "reasons": [
+     "22.5\u00d7 forward earnings, pricier than the group median of 12.6\u00d7",
+     "Lagging its sector group: +18% over the past year (excluding the last month) vs. a median of +45%",
+     "Slower growth than its group: revenue +9% year over year vs. a median of +34%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $37.40, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2026-12-26",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "EQIX",
+    "name": "Equinix, Inc.",
+    "lean": "up",
+    "score": 0.376,
+    "conviction": "Low",
+    "price": 1072.96,
+    "etf_price": 45.17,
+    "reasons": [
+     "More analyst upside than its group: the average target is +15% from here vs. a median of +7%",
+     "Leading its sector group: +32% over the past year (excluding the last month) vs. a median of +12%"
+    ],
+    "risk": "52.5\u00d7 forward earnings, pricier than the group median of 37.1\u00d7, which cuts against the call.",
+    "invalidation": "A close below $1,028.42, the 200-day moving average.",
+    "ai": null
+   }
   ]
  }
 }
