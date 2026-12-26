@@ -39,6 +39,7 @@ def inputs() -> tuple[dict[str, list[str]], pd.DataFrame, dict[str, dict]]:
 def _generate(hist: dict, today: str) -> list[dict]:
     cands, closes, infos = inputs()
     chosen: set[str] = I.recent_tickers(hist, today)
+    taken_today: set[str] = set()
     out = []
     for sector in config.FEATURED_SECTORS:
         tickers = [t for t in cands[sector["name"]] if t in closes]
@@ -46,10 +47,11 @@ def _generate(hist: dict, today: str) -> list[dict]:
         if raw.empty:
             continue
         scored = I.score(raw)
-        t = I.pick(scored, chosen, hist)
+        t = I.pick(scored, chosen, hist, taken_today)
         if t is None:
             continue
-        chosen.add(t)  # one stock can't fill two sectors on the same day (AI and Tech overlap)
+        chosen.add(t)
+        taken_today.add(t)  # one stock can't fill two sectors on the same day (AI and Tech overlap)
         etf_px = closes[sector["etf"]].dropna().iloc[-1] if sector["etf"] in closes else None
         out.append(I.make_idea(sector, t, scored, etf_px or 0, today))
     return out
