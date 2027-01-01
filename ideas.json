@@ -10199,6 +10199,127 @@
     "invalidation": "A close above $72.43, 9% from the pick (about 1.5 typical monthly moves).",
     "ai": null
    }
+  ],
+  "2027-01-01": [
+   {
+    "date": "2027-01-01",
+    "sector": "Technology",
+    "etf": "XLK",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "lean": "down",
+    "score": -0.019,
+    "conviction": "Low",
+    "price": 134.31,
+    "etf_price": 162.99,
+    "reasons": [
+     "Less analyst upside than its group: the average target is -4% from here vs. a median of +34%",
+     "Slower growth than its group: revenue +24% year over year vs. a median of +42%"
+    ],
+    "risk": "Trading 25% above its 200-day average ($107.33), which cuts against the call.",
+    "invalidation": "A close above $157.57, 17% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2027-01-01",
+    "sector": "Artificial Intelligence",
+    "etf": "AIQ",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "lean": "down",
+    "score": -1.075,
+    "conviction": "High",
+    "price": 389.99,
+    "etf_price": 55.12,
+    "reasons": [
+     "180.1\u00d7 forward earnings, pricier than the group median of 22.2\u00d7",
+     "Lagging its sector group: -7% over the past year (excluding the last month) vs. a median of -2%",
+     "Slower growth than its group: revenue -0% year over year vs. a median of +22%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $471.36, 21% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2027-01-01",
+    "sector": "Financials",
+    "etf": "XLF",
+    "ticker": "V",
+    "name": "Visa Inc.",
+    "lean": "up",
+    "score": 0.225,
+    "conviction": "Low",
+    "price": 434.24,
+    "etf_price": 54.9,
+    "reasons": [
+     "Leading its sector group: +21% over the past year (excluding the last month) vs. a median of +3%",
+     "Trading 19% above its 200-day average ($363.60)",
+     "Faster growth than its group: revenue +13% year over year vs. a median of +11%"
+    ],
+    "risk": "25.3\u00d7 forward earnings, pricier than the group median of 12.0\u00d7, which cuts against the call.",
+    "invalidation": "A close below $391.11, 10% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2027-01-01",
+    "sector": "Consumer Discretionary",
+    "etf": "XLY",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "lean": "down",
+    "score": -0.813,
+    "conviction": "High",
+    "price": 389.99,
+    "etf_price": 116.83,
+    "reasons": [
+     "180.1\u00d7 forward earnings, pricier than the group median of 24.5\u00d7",
+     "Lagging its sector group: -7% over the past year (excluding the last month) vs. a median of +2%",
+     "Less analyst upside than its group: the average target is +4% from here vs. a median of +13%"
+    ],
+    "risk": "All signals point the same way, which can indicate a crowded trade that is prone to sharp reversals.",
+    "invalidation": "A close above $471.36, 21% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   },
+   {
+    "date": "2027-01-01",
+    "sector": "Energy",
+    "etf": "XLE",
+    "ticker": "SLB",
+    "name": "SLB N.V.",
+    "lean": "down",
+    "score": -0.551,
+    "conviction": "Medium",
+    "price": 46.65,
+    "etf_price": 62.74,
+    "reasons": [
+     "Trading 8% below its 200-day average ($50.70)",
+     "Slower growth than its group: revenue +6% year over year vs. a median of +34%",
+     "Lagging its sector group: +31% over the past year (excluding the last month) vs. a median of +47%"
+    ],
+    "risk": "More analyst upside than its group: the average target is +32% from here vs. a median of +11%, which cuts against the call.",
+    "invalidation": "A close above $50.70, the 200-day moving average.",
+    "ai": null
+   },
+   {
+    "date": "2027-01-01",
+    "sector": "Real Estate",
+    "etf": "XLRE",
+    "ticker": "CBRE",
+    "name": "CBRE Group, Inc.",
+    "lean": "up",
+    "score": 0.02,
+    "conviction": "Low",
+    "price": 135.7,
+    "etf_price": 43.7,
+    "reasons": [
+     "More analyst upside than its group: the average target is +26% from here vs. a median of +11%",
+     "15.2\u00d7 forward earnings, cheaper than the group median of 35.6\u00d7",
+     "Faster growth than its group: revenue +13% year over year vs. a median of +12%"
+    ],
+    "risk": "Lagging its sector group: -16% over the past year (excluding the last month) vs. a median of +11%, which cuts against the call.",
+    "invalidation": "A close below $114.80, 15% from the pick (about 1.5 typical monthly moves).",
+    "ai": null
+   }
   ]
  }
 }
